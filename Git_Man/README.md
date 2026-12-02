@@ -146,7 +146,7 @@ cd REPOSITORY
 
 # 별첨
 
-자주 만나는 오류
+자주 식별되는 오류
 
 (1) remote origin already exists
 
