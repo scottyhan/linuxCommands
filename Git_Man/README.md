@@ -1,4 +1,5 @@
 # Git은 파일의 변경 이력을 내 컴퓨터에 기록하고 관리한다.
+
 GitHub은 그 저장소를 인터넷에 보관하고 다른 사람과 공유하는 원격 서비스이다.
 
 Repository(저장소): 파일과 변경 이력을 관리하는 공간
@@ -13,6 +14,7 @@ Stage(스테이징): 다음 커밋에 포함할 파일과 변경 사항을 고�
 
 
 ## 1. Git 설치 확인 및 사용자 정보 설정
+
 git --verison
 
 커밋 작성자 이름과 이메일도 설정함
@@ -24,6 +26,7 @@ get config --global --list
 
 
 ## 2. 기존 프로젝트 폴더를 로컬 저장소로 만들기
+
 cd (project 경로)
 
 위 설정 경로 저장소를 초기화 하고 기본 브랙치를 main으로 만듬
@@ -36,6 +39,7 @@ Git에 올리면 안되는 비밀번호, 토큰, 개인 설정 파일은 .gitign
 
 
 ## 3. 첫 커밋 만들기
+
 git add . ( .은 현재 폴더의 변경 파일을 추가하라는 뜻)
 
 git status
@@ -46,6 +50,7 @@ git commit -m "Initial commit"
 
 
 ## 4. Github에 빈 저장소 만들고 연결하기
+
 repositories 생성후 해당 레포지토리 https 주소 복사후
 git remote add origin https~~~.git
 
@@ -60,6 +65,7 @@ git push -u origin main
 
 
 ## 5. 브랜치에서 기능 작업하기
+
 git switch -c feature/login  (자유변경)
 => 이 명령어는 feature/login 이라는 브랜치를 새로 만들고 그 브랜치로 이동하는것이다
 
@@ -74,6 +80,7 @@ git push -u origin feature/login
 
 
 ## 6. 다른 사람의 변경 사항 가져오기 ( PULL )
+
 git switch main
 git pull
 => 첫 push 에서 -u로 브랜치 연결해두었다면 현재 브랜치의 원격 변경을 가져온다.
@@ -138,6 +145,7 @@ cd REPOSITORY
 
 
 # 별첨
+
 자주 만나는 오류
 
 (1) remote origin already exists
